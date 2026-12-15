@@ -5,7 +5,7 @@
 <div align="center">
 
 [![Profile Views](https://komarev.com/ghpvc/?username=karimovv21&style=flat-square&color=58a6ff&label=Profile+Views)](https://github.com/karimovv21)
-[![GitHub followers](https://img.shields.io/github/followers/karimovv21?style=flat-square&logo=github&logoColor=white&label=Followers&color=161b22)](https://github.com/karimovv21?tab=followers)
+[![GitHub Followers](https://img.shields.io/github/followers/karimovv21?style=flat-square&logo=github&logoColor=white&label=Followers&color=161b22)](https://github.com/karimovv21?tab=followers)
 
 </div>
 
@@ -22,9 +22,9 @@ Frontend developer focused on building clean, responsive, and user-friendly web 
 
 <div align="center">
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
@@ -35,7 +35,7 @@ Frontend developer focused on building clean, responsive, and user-friendly web 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=karimovv21&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub stats for karimovv21" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=karimovv21&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats for karimovv21" />
 <img height="170" src="https://streak-stats.demolab.com?user=karimovv21&theme=github-dark&hide_border=true&border_radius=8" alt="GitHub streak stats for karimovv21" />
 
 </div>
@@ -77,5 +77,7 @@ Frontend developer focused on building clean, responsive, and user-friendly web 
 </div>
 
 <div align="center">
-  <sub>TODO: Replace the LinkedIn and Telegram links with your real profile URLs.</sub>
+
+<sub>TODO: Replace the LinkedIn and Telegram links with your real profile URLs.</sub>
+
 </div>
